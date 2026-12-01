@@ -7,7 +7,7 @@
 | Artifact | Status | Value / Notes |
 |---|---|---|
 | **Live HTTPS URL** | Ready & Verified | `https://chart-readiness-179023025964.us-central1.run.app` |
-| **Git Repository** | Local git initialized (`.env` ignored) | Ready to push to GitHub (`AshishSys/medblocks-chart-readiness`) |
+| **Git Repository** | Ready & Pushed (`.env` ignored) | `https://github.com/AshishSys/medblocks-chart-readiness` |
 | **Demo Video (<= 5 min)** | Pending recording | Use the script in Section 3 below |
 | **Challenge Form + Slack Post** | Drafts ready | Copy-paste templates in Section 4 below |
 
@@ -78,7 +78,7 @@ Toggle **`🎤 Demo cues`** in the top navy bar if you want step reminders on sc
 ### Slack Channel Post Template
 > Hey everyone! Here is my submission for the Medblocks 15-Day FHIR Challenge — **Chart Readiness**:
 > - **Live HTTPS App (Cloud Run):** https://chart-readiness-179023025964.us-central1.run.app
-> - **GitHub Repo:** `<PASTE_GITHUB_REPO_URL>`
+> - **GitHub Repo:** https://github.com/AshishSys/medblocks-chart-readiness
 > - **5-Min Demo Video:** `<PASTE_VIDEO_URL>`
 >
 > **What it does:** Lists, searches (`GET /Patient?name=`), creates (`POST /Patient` with gender & future-date validation), and edits (`PUT /Patient/{id}` preserving `identifier`) patients on my Medblocks FHIR server, then opens a patient chart with LOINC vital-sign SVG charts, active conditions, active medications, and a 5-check Readiness strip (including a safe possible-duplicate check). All FHIR calls run through a Bun `/fhir/*` proxy so the bearer token never leaves the server.
